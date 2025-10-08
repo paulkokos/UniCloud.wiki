@@ -39,12 +39,12 @@
 
   | Feature | Status |
   |---------|--------|
-  | User Authentication | ✅ Implemented |
-  | Google Drive Integration | 🚧 In Progress |
-  | OneDrive Integration | 📋 Planned |
-  | iCloud Integration | 📋 Planned |
-  | Desktop UI | 🚧 Basic Structure |
-  | File Sync | 📋 Planned |
+  | User Authentication |  Implemented |
+  | Google Drive Integration |  In Progress |
+  | OneDrive Integration |  Planned |
+  | iCloud Integration |  Planned |
+  | Desktop UI |  Basic Structure |
+  | File Sync |  Planned |
 
   ## Contributing
 
